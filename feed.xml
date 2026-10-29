@@ -7,7 +7,7 @@
     <title>AI小喇叭</title>
     <description>AI小喇叭，开始广播啦！AI生成的环球话题播客（实验性 · 免费 · 个人分享）：环球见闻、科技与AI、经济与生活、历史与文化。资料来自互联网公开信息（以英文资料为主），中文普通话播报，AI主播美舟主持。Meizon 出品。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 26 Oct 2026 03:48:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 29 Oct 2026 06:39:20 GMT</lastBuildDate>
     <link>https://meizon.me</link>
     <atom:link href="https://meizon.me/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>美舟 · Meizon</itunes:author>
@@ -24,14 +24,14 @@
       <link>https://meizon.me</link>
     </image>
     <item>
-      <title>2026-10-25 见闻：塞尔维亚学生赢下大选、Lula逆转、法国街头、内存比电脑贵</title>
-      <description>大家好，我是美舟。AI小喇叭，开始广播啦！ 今天是2026年10月25号，星期天。 几个小时前，塞尔维亚的武契奇站到镜头前，说了一句话：很清楚，我们输掉了这次选举。</description>
-      <enclosure url="https://meizon.me/episodes/2026-10-25.mp3" length="24423597" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://meizon.me/episodes/2026-10-25.mp3</guid>
-      <pubDate>Mon, 26 Oct 2026 04:30:00 GMT</pubDate>
-      <itunes:duration>16:57</itunes:duration>
+      <title>特别节目：请AI来当网管</title>
+      <description>大家好，我是美舟。AI小喇叭，开始广播啦！今天是2026年10月29号，星期四。 过去一个月，有一个微软账号，被世界各地的陌生人试了100多次密码。试的人在香港，在伊拉克，在摩洛哥，也在美国的芝加哥、洛杉矶、弗吉尼亚。这个账号的主人，是一家小会计师事务所里一位已经退休的合伙人。老先生自己完全不知道这回事。 发现这件事的，不是哪位IT专家，而是一个刚刚上岗几天的AI值班员。本节目的制作人，是一位湾区的会计师。这个AI值班员，就是制作人上个星期和AI一起搭起来的。</description>
+      <enclosure url="https://meizon.me/episodes/2026-10-29-ai-it-takeover.mp3" length="19386037" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://meizon.me/episodes/2026-10-29-ai-it-takeover.mp3</guid>
+      <pubDate>Thu, 29 Oct 2026 14:00:00 GMT</pubDate>
+      <itunes:duration>16:08</itunes:duration>
       <itunes:author>美舟 · Meizon</itunes:author>
-      <itunes:summary>大家好，我是美舟。AI小喇叭，开始广播啦！ 今天是2026年10月25号，星期天。 几个小时前，塞尔维亚的武契奇站到镜头前，说了一句话：很清楚，我们输掉了这次选举。</itunes:summary>
+      <itunes:summary>大家好，我是美舟。AI小喇叭，开始广播啦！今天是2026年10月29号，星期四。 过去一个月，有一个微软账号，被世界各地的陌生人试了100多次密码。试的人在香港，在伊拉克，在摩洛哥，也在美国的芝加哥、洛杉矶、弗吉尼亚。这个账号的主人，是一家小会计师事务所里一位已经退休的合伙人。老先生自己完全不知道这回事。 发现这件事的，不是哪位IT专家，而是一个刚刚上岗几天的AI值班员。本节目的制作人，是一位湾区的会计师。这个AI值班员，就是制作人上个星期和AI一起搭起来的。</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>

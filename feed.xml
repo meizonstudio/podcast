@@ -7,7 +7,7 @@
     <title>AI小喇叭</title>
     <description>AI小喇叭，开始广播啦！AI生成的环球话题播客（实验性 · 免费 · 个人分享）：环球见闻、科技与AI、经济与生活、历史与文化。资料来自互联网公开信息（以英文资料为主），中文普通话播报，AI主播美舟主持。Meizon 出品。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 27 Nov 2026 21:28:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 23:55:16 GMT</lastBuildDate>
     <link>https://meizon.me</link>
     <atom:link href="https://meizon.me/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>美舟 · Meizon</itunes:author>
@@ -26,10 +26,10 @@
     <item>
       <title>西游记 第一集：石猴出世（睡前故事）</title>
       <description>给小朋友的睡前故事《西游记》，第一集，石猴出世。忠于原著第一回，普通话讲述，适合两到四岁。本节目由人工智能生成。</description>
-      <enclosure url="https://meizon.me/episodes/2026-11-27-xiyouji-01.mp3" length="10776389" type="audio/mpeg"/>
+      <enclosure url="https://meizon.me/episodes/2026-11-27-xiyouji-01.mp3" length="13987570" type="audio/mpeg"/>
       <guid isPermaLink="true">https://meizon.me/episodes/2026-11-27-xiyouji-01.mp3</guid>
       <pubDate>Fri, 27 Nov 2026 21:30:00 GMT</pubDate>
-      <itunes:duration>11:13</itunes:duration>
+      <itunes:duration>14:34</itunes:duration>
       <itunes:author>美舟 · Meizon</itunes:author>
       <itunes:summary>给小朋友的睡前故事《西游记》，第一集，石猴出世。忠于原著第一回，普通话讲述，适合两到四岁。本节目由人工智能生成。</itunes:summary>
       <itunes:explicit>no</itunes:explicit>

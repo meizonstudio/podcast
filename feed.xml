@@ -7,7 +7,7 @@
     <title>AI小喇叭</title>
     <description>AI小喇叭，开始广播啦！AI生成的环球话题播客（实验性 · 免费 · 个人分享）：环球见闻、科技与AI、经济与生活、历史与文化。资料来自互联网公开信息（以英文资料为主），中文普通话播报，AI主播美舟主持。Meizon 出品。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 04 Nov 2026 05:26:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 21:28:41 GMT</lastBuildDate>
     <link>https://meizon.me</link>
     <atom:link href="https://meizon.me/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>美舟 · Meizon</itunes:author>
@@ -23,6 +23,17 @@
       <title>AI小喇叭</title>
       <link>https://meizon.me</link>
     </image>
+    <item>
+      <title>西游记 第一集：石猴出世（睡前故事）</title>
+      <description>给小朋友的睡前故事《西游记》，第一集，石猴出世。忠于原著第一回，普通话讲述，适合两到四岁。本节目由人工智能生成。</description>
+      <enclosure url="https://meizon.me/episodes/2026-11-27-xiyouji-01.mp3" length="10776389" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://meizon.me/episodes/2026-11-27-xiyouji-01.mp3</guid>
+      <pubDate>Fri, 27 Nov 2026 21:30:00 GMT</pubDate>
+      <itunes:duration>11:13</itunes:duration>
+      <itunes:author>美舟 · Meizon</itunes:author>
+      <itunes:summary>给小朋友的睡前故事《西游记》，第一集，石猴出世。忠于原著第一回，普通话讲述，适合两到四岁。本节目由人工智能生成。</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>特别节目：美国中期选举之夜，一场蓝色浪潮</title>
       <description>大家好，我是美舟。AI小喇叭，开始广播啦！现在是美国西部时间2026年11月3号，星期二的深夜，美国中期选举的投票刚刚结束。 今晚，美国得克萨斯州选出了一位民主党的联邦参议员。上一次发生这种事，是1988年。这位新当选的参议员叫James Talarico，今年37岁。也就是说，德州上一次选出民主党参议员的时候，Talarico本人还没有出生。 同一个晚上，堪萨斯州也选出了一位民主党参议员，那是将近一百年来的第一次。美国各大电视网已经陆续宣布：民主党拿下了国会参议院，也拿下了众议院。</description>

@@ -7,7 +7,7 @@
     <title>AI小喇叭</title>
     <description>AI小喇叭，开始广播啦！AI生成的环球话题播客（实验性 · 免费 · 个人分享）：环球见闻、科技与AI、经济与生活、历史与文化。资料来自互联网公开信息（以英文资料为主），中文普通话播报，AI主播美舟主持。Meizon 出品。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 27 Nov 2026 23:55:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:06:25 GMT</lastBuildDate>
     <link>https://meizon.me</link>
     <atom:link href="https://meizon.me/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>美舟 · Meizon</itunes:author>
@@ -23,6 +23,17 @@
       <title>AI小喇叭</title>
       <link>https://meizon.me</link>
     </image>
+    <item>
+      <title>特别节目：不写"如果…就…"，让AI来判断</title>
+      <description>大家好，我是美舟。AI小喇叭，开始广播啦！今天是2026年12月8号，星期二。 有一件事，听起来有点矛盾。本节目的制作人，是一位湾区的会计师。这一年，AI帮制作人省下了大把的时间，可制作人每天工作的时间，反而比以前更长了。不是因为AI不好用，恰恰是因为它太好用：以前想都不敢想的项目，现在一个接一个地冒出来，做完一个，又想做下一个。 本节目由人工智能生成，是一档个人分享，今天的内容主要来自制作人第一手的经历，只供参考。</description>
+      <enclosure url="https://meizon.me/episodes/2026-12-08-agentic-workflow.mp3" length="26048437" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://meizon.me/episodes/2026-12-08-agentic-workflow.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 GMT</pubDate>
+      <itunes:duration>21:41</itunes:duration>
+      <itunes:author>美舟 · Meizon</itunes:author>
+      <itunes:summary>大家好，我是美舟。AI小喇叭，开始广播啦！今天是2026年12月8号，星期二。 有一件事，听起来有点矛盾。本节目的制作人，是一位湾区的会计师。这一年，AI帮制作人省下了大把的时间，可制作人每天工作的时间，反而比以前更长了。不是因为AI不好用，恰恰是因为它太好用：以前想都不敢想的项目，现在一个接一个地冒出来，做完一个，又想做下一个。 本节目由人工智能生成，是一档个人分享，今天的内容主要来自制作人第一手的经历，只供参考。</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>西游记 第一集：石猴出世（睡前故事）</title>
       <description>给小朋友的睡前故事《西游记》，第一集，石猴出世。忠于原著第一回，普通话讲述，适合两到四岁。本节目由人工智能生成。</description>
